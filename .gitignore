@@ -1,0 +1,22 @@
+```gitignore
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+.idea/
+.vscode/
+
+# Uploads
+uploads/
+```
